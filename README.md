@@ -1,0 +1,2 @@
+# kirgyzandromeda
+kirgyz tampan idaman
